@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password generator</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #002339;
+            color: aliceblue;
+        }
+        .container {
+            margin: 12%;
+            width: 90%;
+            max-width: 600px;
+        }
+        .display {
+            width: 100%;
+            color: #333;
+            background-color: #fff;
+            margin-top: 50px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-radius: 10px;
+            padding: 10px 15px;
+        }
+        h1 {
+            font-size: 45px;
+            font-weight: 500;
+        }
+        span{
+            color: #019f55;
+            border-bottom:3px solid #019f55;
+            padding-bottom: 6px;
+        }
+        img {
+            width: 25px;
+            cursor: pointer;
+        }
+        input {
+            border: 0;
+            outline: none;
+            font-size: 18px;
+        }
+        button {
+            padding: 10px 12px;
+            border-radius: 10px;
+            outline: none;
+            border: none;
+            background-color: #019f55;
+            color: white;
+            border: 2px solid #fff;
+            font-size: 17px;
+            font-weight: 600;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        button:hover {
+            color: #002339;
+            border: 2px solid #cce6f7;
+        }
+        button img{
+            width: 15px;
+            margin-right: 3px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Generate a <br><span> Random password</span></h1>
+        <div class="display">
+            <input type="text" id="password" placeholder="password">
+            <img src="./images/copy.png" alt="a copy image icon" onclick="copy()">
+        </div>
+        <button id="tap" onclick="createPassword()"><img src="./images/generate.png" alt="">Generate Password</button>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
